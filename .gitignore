@@ -1,0 +1,22 @@
+# Локальні налаштування та службові скрипти Claude
+# (скрипт збирання статей не ігнорується — він стосується статей)
+.claude/*
+!.claude/build-articles.ps1
+
+# Робочі нотатки, плани та дослідження
+handoff.md
+handoff-claude-code (1).md
+plan.md
+content-plan.md
+research-report.md
+
+# Технічне завдання
+ТЗ — сторінка Software and Computer Museum.docx
+
+# Системні та тимчасові файли
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+.vscode/
