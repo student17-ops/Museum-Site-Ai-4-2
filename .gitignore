@@ -3,6 +3,7 @@
 .claude/*
 !.claude/build-articles.ps1
 !.claude/skills/
+!.claude/agents/
 
 # Робочі нотатки, плани та дослідження
 handoff.md
