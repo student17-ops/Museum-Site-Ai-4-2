@@ -1,0 +1,73 @@
+/*
+ * Розділ «Статті»: список (articles.html) і сторінки статей (articles/*.html).
+ * Підключається після page.css. Значення — тільки var(--…) з tokens.css; числа лише в @media.
+ * Сторінки статей збирає скрипт .claude/build-articles.ps1 з файлів articles/*.md.
+ */
+
+/* Поточна сторінка в навігації (у bundle.css — лише aria-current="location") */
+.scm-header__nav a[aria-current="page"] { box-shadow: inset 0 calc(-1 * var(--current-bar)) 0 0 currentColor; }
+
+/* ---------- Список статей ---------- */
+.article-card .scm-window__body { display: grid; gap: var(--space-3); align-content: start; }
+.article-card .scm-window__heading { margin: 0; overflow-wrap: anywhere; }
+.article-card__meta { margin: 0; font: var(--type-body); font-family: var(--font-mono); color: var(--text-muted); }
+.article-card__desc { margin: 0; font: var(--type-body); }
+.article-card .scm-window__footer .scm-btn { display: flex; width: 100%; }
+
+/* ---------- Сторінка статті ---------- */
+.article-meta { margin: 0; font: var(--type-body); }
+
+/* Текст статті — вузька колонка для зручного читання */
+.article-body {
+  max-width: var(--hero-links-max);
+  margin: 0 auto;
+  font: var(--type-body);
+  color: var(--text);
+}
+.article-body > * + * { margin-top: var(--space-4); }
+.article-body p,
+.article-body ul,
+.article-body ol { margin-bottom: 0; }
+.article-body h2 {
+  margin: var(--space-7) 0 0;
+  font: var(--type-h3);
+}
+.article-body > h2:first-child { margin-top: 0; }
+.article-body ul,
+.article-body ol { padding-left: var(--space-5); }
+.article-body li + li { margin-top: var(--space-2); }
+.article-body strong { font-weight: 700; }
+
+/* Блоки «Цікаво знати» і «Для уроку» — вікна системи */
+.article-box { margin-top: var(--space-7); }
+.article-box .scm-window__body > * { margin: 0; }
+.article-box .scm-window__body > * + * { margin-top: var(--space-3); }
+.article-box h2 { margin: 0; font: var(--type-h3); }
+
+/* Джерела */
+.article-sources {
+  margin-top: var(--space-7);
+  padding-top: var(--space-5);
+  border-top: var(--frame-width) solid var(--border);
+}
+.article-sources h2 { margin: 0; font: var(--type-h3); }
+.article-sources ul { margin: var(--space-3) 0 0; }
+.article-sources a { overflow-wrap: anywhere; }
+
+/* Перехід між статтями */
+.article-nav {
+  max-width: var(--hero-links-max);
+  margin: var(--space-7) auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+@media (max-width: 767px) {
+  .article-body h2,
+  .article-box h2,
+  .article-sources h2 { font: var(--type-h3-mobile); }
+  .article-nav { flex-direction: column; }
+  .article-nav .scm-btn { display: flex; width: 100%; }
+}

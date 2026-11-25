@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Статті — Software and Computer Museum</title>
+<meta name="description" content="Серія статей «Перші комп'ютери України»: перші комп'ютери, їхні творці й те, як перевіряти гучні заяви про історію.">
+<link rel="preload" href="assets/scm/fonts/Handjet-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/scm/fonts/Handjet-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/scm/components/bundle.css">
+<link rel="stylesheet" href="assets/css/page.css">
+<link rel="stylesheet" href="assets/css/articles.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<!-- Піксельні іконки дизайн-системи (сітка 16×16, колір — currentColor) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow-right" viewBox="0 0 16 16"><path fill="currentColor" d="M8 2h1v1h-1zM8 3h2v1h-2zM8 4h3v1h-3zM8 5h4v1h-4zM1 6h12v1h-12zM1 7h13v1h-13zM1 8h13v1h-13zM1 9h12v1h-12zM8 10h4v1h-4zM8 11h3v1h-3zM8 12h2v1h-2zM8 13h1v1h-1z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 16 16"><path fill="currentColor" d="M1 3h14v1h-14zM1 4h14v1h-14zM1 7h14v1h-14zM1 8h14v1h-14zM1 11h14v1h-14zM1 12h14v1h-14z"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 16 16"><path fill="currentColor" d="M1 1h14v1h-14zM1 2h1v1h-1zM14 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM14 3h1v1h-1zM1 4h1v1h-1zM4 4h1v1h-1zM14 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM6 5h3v1h-3zM14 5h1v1h-1zM1 6h1v1h-1zM14 6h1v1h-1zM1 7h1v1h-1zM14 7h1v1h-1zM1 8h1v1h-1zM14 8h1v1h-1zM1 9h14v1h-14zM6 10h4v1h-4zM6 11h4v1h-4zM3 12h10v1h-10zM3 13h10v1h-10z"/></symbol>
+</svg>
+<!-- Шапка -->
+<header class="scm-header" data-theme="light">
+  <div class="scm-header__in">
+    <a class="scm-wordmark" href="index.html" aria-label="Software and Computer Museum — на головну">
+      <svg class="scm-icon" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-monitor"/></svg>
+      <span><b>SCM</b><small>Software and Computer Museum</small></span>
+    </a>
+    <nav class="scm-header__nav" id="scm-nav" aria-label="Розділи сайту">
+      <ul>
+        <li><a href="index.html#excursions">Екскурсії</a></li>
+        <li><a href="exhibits.html">Експонати</a></li>
+        <li><a href="courses.html">Курси</a></li>
+        <li><a href="articles.html" aria-current="page">Статті</a></li>
+        <li><a href="index.html#contacts">Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="scm-header__tools">
+      <div class="scm-lang" role="group" aria-label="Мова сайту">
+        <button class="scm-lang__opt" type="button" lang="uk" data-lang="ua" aria-pressed="true">UA</button>
+        <button class="scm-lang__opt" type="button" lang="en" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="scm-btn scm-btn--primary scm-btn--md scm-header__cta" href="index.html#booking"><span>Записатися</span></a>
+      <button class="scm-header__menu" type="button" aria-expanded="false" aria-controls="scm-nav">
+        <svg class="scm-icon" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+        <span>Меню</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- Перший екран -->
+<section class="scm-hero" id="top" data-theme="inverse" aria-labelledby="hero-title">
+  <div class="scm-hero__in hero-text">
+    <p class="scm-prompt" aria-hidden="true">C:\MUSEUM\СТАТТІ&gt; dir<span class="scm-cursor"></span></p>
+    <h1 class="scm-display" id="hero-title">Статті</h1>
+    <p class="scm-lead">Історії про техніку та людей, які її створювали. Пишемо просто й без жаргону — їх зручно читати разом із дітьми.</p>
+  </div>
+</section>
+
+<!-- Серія статей -->
+<section class="section section--alt" id="series" data-theme="light" aria-labelledby="series-title">
+  <div class="page-container">
+    <header class="scm-section-header section-head">
+      <p class="scm-prompt" aria-hidden="true">C:\MUSEUM\СТАТТІ&gt; dir /w</p>
+      <h2 class="scm-h2" id="series-title">Перші комп'ютери України</h2>
+      <p class="scm-lead">6 статей — від кімнати з тисячами ламп до комп'ютера для інженера. Читайте по порядку або з будь-якої.</p>
+    </header>
+    <div class="scm-grid">
+
+      <article class="scm-window article-card" aria-labelledby="art01">
+        <div class="scm-window__bar"><span class="scm-window__title">СТАТТЯ_01</span><span class="scm-window__ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="scm-window__body">
+          <h3 class="scm-window__heading" id="art01">Кімната завбільшки з клас: яким був перший комп'ютер України</h3>
+          <p class="article-card__meta">1950–1956 · ≈ 4 хв</p>
+          <p class="article-card__desc">Яким був перший комп'ютер України: тисячі скляних ламп, кімната завбільшки з клас і швидкість кишенькового калькулятора.</p>
+        </div>
+        <div class="scm-window__footer">
+          <a class="scm-btn scm-btn--primary scm-btn--md scm-btn--block" href="articles/01-kimnata-zavbilshky-z-klas.html" aria-label="Читати статтю «Кімната завбільшки з клас: яким був перший комп'ютер України»"><span>Читати статтю</span><svg class="scm-icon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </article>
+
+      <article class="scm-window article-card" aria-labelledby="art02">
+        <div class="scm-window__bar"><span class="scm-window__title">СТАТТЯ_02</span><span class="scm-window__ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="scm-window__body">
+          <h3 class="scm-window__heading" id="art02">Лабораторія в монастирі: Сергій Лебедєв і його команда</h3>
+          <p class="article-card__meta">1946–1953 · ≈ 4 хв</p>
+          <p class="article-card__desc">Як невелика команда в зруйнованому монастирі під Києвом менш ніж за три роки збудувала комп'ютер.</p>
+        </div>
+        <div class="scm-window__footer">
+          <a class="scm-btn scm-btn--primary scm-btn--md scm-btn--block" href="articles/02-laboratoriia-v-monastyri.html" aria-label="Читати статтю «Лабораторія в монастирі: Сергій Лебедєв і його команда»"><span>Читати статтю</span><svg class="scm-icon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </article>
+
+      <article class="scm-window article-card" aria-labelledby="art03">
+        <div class="scm-window__bar"><span class="scm-window__title">СТАТТЯ_03</span><span class="scm-window__ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="scm-window__body">
+          <h3 class="scm-window__heading" id="art03">Дві Катерини: жінки, які створювали й «навчали» перші комп'ютери</h3>
+          <p class="article-card__meta">1948–1960 · ≈ 4 хв</p>
+          <p class="article-card__desc">Катерина Шкабара будувала «мозок» машини, а Катерина Ющенко придумала, як із нею «розмовляти».</p>
+        </div>
+        <div class="scm-window__footer">
+          <a class="scm-btn scm-btn--primary scm-btn--md scm-btn--block" href="articles/03-dvi-kateryny.html" aria-label="Читати статтю «Дві Катерини: жінки, які створювали й «навчали» перші комп'ютери»"><span>Читати статтю</span><svg class="scm-icon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </article>
+
+      <article class="scm-window article-card" aria-labelledby="art04">
+        <div class="scm-window__bar"><span class="scm-window__title">СТАТТЯ_04</span><span class="scm-window__ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="scm-window__body">
+          <h3 class="scm-window__heading" id="art04">Комп'ютер, що керував заводом: Віктор Глушков, «Київ» і «Дніпро»</h3>
+          <p class="article-card__meta">1956–1971 · ≈ 3 хв</p>
+          <p class="article-card__desc">Як у Києві комп'ютер уперше не лише рахував, а й допомагав керувати заводом.</p>
+        </div>
+        <div class="scm-window__footer">
+          <a class="scm-btn scm-btn--primary scm-btn--md scm-btn--block" href="articles/04-kompiuter-shcho-keruvav-zavodom.html" aria-label="Читати статтю «Комп'ютер, що керував заводом: Віктор Глушков, «Київ» і «Дніпро»»"><span>Читати статтю</span><svg class="scm-icon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </article>
+
+      <article class="scm-window article-card" aria-labelledby="art05">
+        <div class="scm-window__bar"><span class="scm-window__title">СТАТТЯ_05</span><span class="scm-window__ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="scm-window__body">
+          <h3 class="scm-window__heading" id="art05">Комп'ютер для інженера: «Промінь» і «МИР»</h3>
+          <p class="article-card__meta">1963–1970-ті · ≈ 4 хв</p>
+          <p class="article-card__desc">«Промінь» і «МИР» — комп'ютери, з якими інженер міг працювати сам, без окремих програмістів.</p>
+        </div>
+        <div class="scm-window__footer">
+          <a class="scm-btn scm-btn--primary scm-btn--md scm-btn--block" href="articles/05-kompiuter-dlia-inzhenera.html" aria-label="Читати статтю «Комп'ютер для інженера: «Промінь» і «МИР»»"><span>Читати статтю</span><svg class="scm-icon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </article>
+
+      <article class="scm-window article-card" aria-labelledby="art06">
+        <div class="scm-window__bar"><span class="scm-window__title">СТАТТЯ_06</span><span class="scm-window__ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="scm-window__body">
+          <h3 class="scm-window__heading" id="art06">Перший чи не перший? Як перевіряти гучні заяви про історію</h3>
+          <p class="article-card__meta">увесь період · ≈ 4 хв</p>
+          <p class="article-card__desc">Як перевіряти заяви на кшталт «перший у світі»: п'ять суперечок і чек-лист читача з трьох питань.</p>
+        </div>
+        <div class="scm-window__footer">
+          <a class="scm-btn scm-btn--primary scm-btn--md scm-btn--block" href="articles/06-pershyi-chy-ne-pershyi.html" aria-label="Читати статтю «Перший чи не перший? Як перевіряти гучні заяви про історію»"><span>Читати статтю</span><svg class="scm-icon" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Підвал -->
+<footer class="scm-footer" data-theme="inverse">
+  <div class="scm-footer__in">
+    <a class="scm-wordmark" href="index.html" aria-label="Software and Computer Museum — на головну">
+      <svg class="scm-icon" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><use href="#i-monitor"/></svg>
+      <span><b>SCM</b><small>Software and Computer Museum</small></span>
+    </a>
+    <p class="scm-footer__contacts">вул. Прикладна, 1, Київ<span class="scm-badge" title="Тимчасовий вміст — замінити перед запуском">Заглушка</span> · <a href="tel:+380675394095">067 539 4095</a></p>
+    <div class="scm-lang" role="group" aria-label="Мова сайту">
+      <button class="scm-lang__opt" type="button" lang="uk" data-lang="ua" aria-pressed="true">UA</button>
+      <button class="scm-lang__opt" type="button" lang="en" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <p class="scm-footer__copy">© 2026 Software and Computer Museum</p>
+  </div>
+</footer>
+
+</body>
+</html>
