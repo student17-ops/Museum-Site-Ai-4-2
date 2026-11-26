@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ekskursiia-vid-kalkuliatora-do-pk",
+    "type": "екскурсія",
+    "title": "Від калькулятора до персонального комп'ютера",
+    "duration": "1 година",
+    "audience": "школярі й батьки",
+    "price": "150 грн"
+  },
+  {
+    "id": "ekskursiia-dyskety-i-pershi-programy",
+    "type": "екскурсія",
+    "title": "Дискети, перфокарти й перші програми",
+    "duration": "1,5 години",
+    "audience": "дорослі 40+",
+    "price": "200 грн"
+  },
+  {
+    "id": "ekskursiia-dlia-hrup",
+    "type": "екскурсія",
+    "title": "Оглядова екскурсія для груп",
+    "duration": "2 години",
+    "audience": "вчителі й організатори груп",
+    "price": "1500 грн за групу до 20 осіб"
+  },
+  {
+    "id": "kurs-pershi-kroky-u-prohramuvanni",
+    "type": "курс",
+    "title": "Перші кроки в програмуванні",
+    "lessons": 8,
+    "audience": "школярі й батьки",
+    "price": "1600 грн"
+  },
+  {
+    "id": "kurs-smartfon-i-komp-iuter-bez-strakhu",
+    "type": "курс",
+    "title": "Смартфон і комп'ютер без страху",
+    "lessons": 6,
+    "audience": "дорослі 40+",
+    "price": "1200 грн"
+  },
+  {
+    "id": "kurs-istoriia-tsyfrovykh-tekhnolohii-na-urokakh",
+    "type": "курс",
+    "title": "Історія цифрових технологій на уроках",
+    "lessons": 4,
+    "audience": "вчителі й організатори груп",
+    "price": "1000 грн"
+  }
+]
