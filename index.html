@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software and Computer Museum — Екскурсії, експонати й курси</title>
+  <meta name="description" content="Екскурсії, експонати й курси Software and Computer Museum. Запишіться на екскурсію чи курс онлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти до змісту</a>
+
+  <!-- 1. ШАПКА -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Software and Computer Museum">
+        <svg class="logo-icon" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges">
+          <rect x="1" y="1" width="14" height="10" fill="currentColor"/>
+          <rect x="3" y="3" width="10" height="6" class="logo-screen"/>
+          <rect x="4" y="4" width="3" height="1" fill="currentColor"/>
+          <rect x="4" y="6" width="5" height="1" fill="currentColor"/>
+          <rect x="6" y="11" width="4" height="2" fill="currentColor"/>
+          <rect x="3" y="13" width="10" height="2" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">SCM<span class="logo-sub">Software &amp; Computer Museum</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Меню" data-i18n-attr="aria-label:menu">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+        <span data-i18n="menu">Меню</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основна навігація" data-i18n-attr="aria-label:navLabel">
+        <ul>
+          <li><a href="#tours" data-i18n="navTours">Екскурсії</a></li>
+          <li><a href="#exhibits" data-i18n="navExhibits">Експонати</a></li>
+          <li><a href="#courses" data-i18n="navCourses">Курси</a></li>
+          <li><a href="#contacts" data-i18n="navContacts">Контакти</a></li>
+          <li class="nav-cta"><a class="btn btn-light" href="#signup" data-i18n="ctaSignup">Записатися</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Мова / Language">
+          <button type="button" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-light btn-header" href="#signup" data-i18n="ctaSignup">Записатися</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 2. ПЕРШИЙ ЕКРАН -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <p class="terminal" aria-hidden="true">C:\MUSEUM&gt; run welcome.exe<span class="cursor">_</span></p>
+        <h1 class="hero-title">Software and Computer Museum</h1>
+        <p class="hero-slogan" data-i18n="heroSlogan">Доторкніться до техніки, яка змінила світ, — від перших персональних комп'ютерів до сьогодення.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-light btn-big" href="#tours">
+            <svg class="px-icon" viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><path d="M3 0h2v1h1v3H5v1H3V4H2V1h1zM3 5h2v3H3z" fill="currentColor"/></svg>
+            <span data-i18n="navTours">Екскурсії</span>
+          </a>
+          <a class="btn btn-light btn-big" href="#exhibits">
+            <svg class="px-icon" viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 0h8v6H0zM1 1v4h6V1zM3 6h2v1h2v1H1V7h2z" fill="currentColor"/></svg>
+            <span data-i18n="navExhibits">Експонати</span>
+          </a>
+          <a class="btn btn-light btn-big" href="#courses">
+            <svg class="px-icon" viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 1h3v1h2V1h3v6H5v1H3V7H0zM1 2v4h3V3H3V2zm6 0H5v1H4v3h3z" fill="currentColor"/></svg>
+            <span data-i18n="navCourses">Курси</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2а. МУЗЕЙ ВІДКРИТИЙ (анімація лише на CSS, вимикається через prefers-reduced-motion) -->
+    <section class="open-banner" aria-label="Години роботи" data-i18n-attr="aria-label:openLabel">
+      <div class="container">
+        <div class="window open-window">
+          <div class="window-bar"><span class="window-name">status.exe</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="open-body">
+            <div class="open-pixels" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+            </div>
+            <p class="open-text">
+              <span class="open-line open-line-1" data-i18n="openLine1">Музей відкритий:</span>
+              <span class="open-line open-line-2" data-i18n="openLine2">вівторок–субота, 10:00–18:00,</span>
+              <span class="open-line open-line-3" data-i18n="openLine3">вхід вільний</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ЕКСКУРСІЇ -->
+    <section class="section section-light" id="tours" aria-labelledby="tours-title">
+      <div class="container">
+        <h2 class="section-title" id="tours-title"><span class="prompt" aria-hidden="true">&gt;</span> <span data-i18n="navTours">Екскурсії</span></h2>
+        <p class="section-lead" data-i18n="toursLead">Оберіть формат, який підходить саме Вам: коротка оглядова прогулянка, вечір ностальгії чи урок для всього класу.</p>
+        <p class="placeholder-note" data-i18n="placeholderNote">Тексти, фото, ціни й розклад — тимчасові й будуть замінені.</p>
+
+        <div class="card-grid">
+          <article class="window">
+            <div class="window-bar"><span class="window-name">tour_01.exe</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="window-body">
+              <h3 class="card-title" data-i18n="tour1Title">Від лампи до мікрочипа</h3>
+              <dl class="card-facts">
+                <div><dt data-i18n="duration">Тривалість</dt><dd data-i18n="tour1Dur">60 хвилин</dd></div>
+                <div><dt data-i18n="forWhom">Для кого</dt><dd data-i18n="tour1Who">Для всіх від 10 років</dd></div>
+                <div><dt data-i18n="price">Ціна</dt><dd class="price" data-i18n="tour1Price">150 грн</dd></div>
+              </dl>
+              <a class="btn btn-dark" href="#signup" data-direction="tour-1" data-i18n="ctaSignup">Записатися</a>
+            </div>
+          </article>
+
+          <article class="window">
+            <div class="window-bar"><span class="window-name">tour_02.exe</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="window-body">
+              <h3 class="card-title" data-i18n="tour2Title">Комп'ютери нашого дитинства</h3>
+              <dl class="card-facts">
+                <div><dt data-i18n="duration">Тривалість</dt><dd data-i18n="tour2Dur">90 хвилин</dd></div>
+                <div><dt data-i18n="forWhom">Для кого</dt><dd data-i18n="tour2Who">Дорослі та родини</dd></div>
+                <div><dt data-i18n="price">Ціна</dt><dd class="price" data-i18n="tour2Price">200 грн</dd></div>
+              </dl>
+              <a class="btn btn-dark" href="#signup" data-direction="tour-2" data-i18n="ctaSignup">Записатися</a>
+            </div>
+          </article>
+
+          <article class="window">
+            <div class="window-bar"><span class="window-name">tour_03.exe</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="window-body">
+              <h3 class="card-title" data-i18n="tour3Title">Екскурсія для шкільної групи</h3>
+              <dl class="card-facts">
+                <div><dt data-i18n="duration">Тривалість</dt><dd data-i18n="tour3Dur">75 хвилин</dd></div>
+                <div><dt data-i18n="forWhom">Для кого</dt><dd data-i18n="tour3Who">Класи до 25 учнів із вчителем</dd></div>
+                <div><dt data-i18n="price">Ціна</dt><dd class="price" data-i18n="tour3Price">2 500 грн за групу</dd></div>
+              </dl>
+              <a class="btn btn-dark" href="#signup" data-direction="tour-3" data-i18n="ctaSignup">Записатися</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ЕКСПОНАТИ -->
+    <section class="section section-blue" id="exhibits" aria-labelledby="exhibits-title">
+      <div class="container">
+        <h2 class="section-title" id="exhibits-title"><span class="prompt" aria-hidden="true">&gt;</span> <span data-i18n="navExhibits">Експонати</span></h2>
+        <p class="section-lead" data-i18n="exhibitsLead">Кілька з понад сотні предметів нашої колекції. Більшість із них можна побачити наживо під час екскурсії.</p>
+
+        <div class="exhibit-grid" id="exhibit-list">
+          <article class="window exhibit">
+            <div class="window-bar"><span class="window-name">pc_80s.bmp</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="exhibit-photo">
+              <svg viewBox="0 0 32 24" role="img" aria-label="Ілюстрація: персональний комп'ютер" data-i18n-attr="aria-label:ex1Alt" shape-rendering="crispEdges">
+                <rect x="8" y="2" width="16" height="12" fill="#233a7e"/><rect x="10" y="4" width="12" height="8" fill="#ffffff"/>
+                <rect x="11" y="5" width="6" height="1" fill="#1c4587"/><rect x="11" y="7" width="8" height="1" fill="#1c4587"/><rect x="11" y="9" width="2" height="1" fill="#1c4587"/>
+                <rect x="6" y="15" width="20" height="3" fill="#1c4587"/><rect x="20" y="16" width="4" height="1" fill="#ffffff"/>
+                <rect x="4" y="19" width="24" height="3" fill="#233a7e"/><rect x="6" y="20" width="20" height="1" fill="#d3dbef"/>
+              </svg>
+              <span class="photo-badge" data-i18n="photoTemp">фото тимчасове</span>
+            </div>
+            <div class="window-body">
+              <h3 class="card-title"><span data-i18n="ex1Title">Персональний комп'ютер</span> <span class="year">1983</span></h3>
+              <p data-i18n="ex1Text">Один із перших домашніх комп'ютерів у нашій колекції. Він досі вмикається та завантажує програми з дискети.</p>
+            </div>
+          </article>
+
+          <article class="window exhibit">
+            <div class="window-bar"><span class="window-name">floppy.bmp</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="exhibit-photo">
+              <svg viewBox="0 0 32 24" role="img" aria-label="Ілюстрація: дискета" data-i18n-attr="aria-label:ex2Alt" shape-rendering="crispEdges">
+                <rect x="6" y="1" width="20" height="22" fill="#233a7e"/><rect x="9" y="2" width="14" height="6" fill="#ffffff"/>
+                <rect x="10" y="3" width="8" height="1" fill="#1c4587"/><rect x="10" y="5" width="10" height="1" fill="#1c4587"/>
+                <rect x="14" y="11" width="4" height="4" fill="#d3dbef"/><rect x="15" y="12" width="2" height="2" fill="#233a7e"/>
+                <rect x="15" y="17" width="2" height="5" fill="#d3dbef"/><rect x="7" y="9" width="1" height="2" fill="#d3dbef"/>
+              </svg>
+              <span class="photo-badge" data-i18n="photoTemp">фото тимчасове</span>
+            </div>
+            <div class="window-body">
+              <h3 class="card-title"><span data-i18n="ex2Title">Дискета 5,25 дюйма</span> <span class="year">1978</span></h3>
+              <p data-i18n="ex2Text">Гнучкий диск, на який вміщувалося менше, ніж одна сучасна фотографія. Колись на ньому зберігали цілі програми.</p>
+            </div>
+          </article>
+
+          <article class="window exhibit">
+            <div class="window-bar"><span class="window-name">gui_os.bmp</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="exhibit-photo">
+              <svg viewBox="0 0 32 24" role="img" aria-label="Ілюстрація: вікна графічної ОС" data-i18n-attr="aria-label:ex3Alt" shape-rendering="crispEdges">
+                <rect x="2" y="2" width="20" height="14" fill="#233a7e"/><rect x="3" y="4" width="18" height="11" fill="#ffffff"/>
+                <rect x="10" y="8" width="20" height="14" fill="#1c4587"/><rect x="11" y="10" width="18" height="11" fill="#ffffff"/>
+                <rect x="13" y="12" width="3" height="3" fill="#233a7e"/><rect x="18" y="12" width="3" height="3" fill="#233a7e"/><rect x="23" y="12" width="3" height="3" fill="#233a7e"/>
+                <rect x="13" y="17" width="10" height="1" fill="#d3dbef"/>
+                <rect x="5" y="6" width="1" height="5" fill="#233a7e"/><rect x="6" y="7" width="1" height="3" fill="#233a7e"/><rect x="7" y="8" width="1" height="1" fill="#233a7e"/>
+              </svg>
+              <span class="photo-badge" data-i18n="photoTemp">фото тимчасове</span>
+            </div>
+            <div class="window-body">
+              <h3 class="card-title"><span data-i18n="ex3Title">Перша версія графічної ОС</span> <span class="year">1985</span></h3>
+              <p data-i18n="ex3Text">Вікна, іконки та мишка замість суцільного тексту на екрані. Саме звідси почався звичний нам комп'ютер.</p>
+            </div>
+          </article>
+
+          <article class="window exhibit">
+            <div class="window-bar"><span class="window-name">console.bmp</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="exhibit-photo">
+              <svg viewBox="0 0 32 24" role="img" aria-label="Ілюстрація: ігровий джойстик" data-i18n-attr="aria-label:ex4Alt" shape-rendering="crispEdges">
+                <rect x="4" y="7" width="24" height="11" fill="#233a7e"/><rect x="2" y="9" width="2" height="7" fill="#233a7e"/><rect x="28" y="9" width="2" height="7" fill="#233a7e"/>
+                <rect x="7" y="11" width="6" height="2" fill="#ffffff"/><rect x="9" y="9" width="2" height="6" fill="#ffffff"/>
+                <rect x="21" y="10" width="3" height="3" fill="#d3dbef"/><rect x="24" y="13" width="3" height="3" fill="#d3dbef"/>
+                <rect x="14" y="13" width="2" height="1" fill="#d3dbef"/><rect x="17" y="13" width="2" height="1" fill="#d3dbef"/>
+                <rect x="15" y="2" width="2" height="5" fill="#1c4587"/>
+              </svg>
+              <span class="photo-badge" data-i18n="photoTemp">фото тимчасове</span>
+            </div>
+            <div class="window-body">
+              <h3 class="card-title"><span data-i18n="ex4Title">Ігрова приставка 90-х</span> <span class="year">1991</span></h3>
+              <p data-i18n="ex4Text">Приставка, яка підключалася до телевізора. У залі можна зіграти в кілька класичних ігор.</p>
+            </div>
+          </article>
+
+          <article class="window exhibit">
+            <div class="window-bar"><span class="window-name">printer.bmp</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="exhibit-photo">
+              <svg viewBox="0 0 32 24" role="img" aria-label="Ілюстрація: матричний принтер" data-i18n-attr="aria-label:ex5Alt" shape-rendering="crispEdges">
+                <rect x="9" y="1" width="14" height="9" fill="#ffffff"/><rect x="11" y="3" width="10" height="1" fill="#1c4587"/><rect x="11" y="5" width="8" height="1" fill="#1c4587"/><rect x="11" y="7" width="9" height="1" fill="#1c4587"/>
+                <rect x="3" y="10" width="26" height="10" fill="#233a7e"/><rect x="7" y="12" width="18" height="2" fill="#1c4587"/>
+                <rect x="23" y="16" width="2" height="2" fill="#d3dbef"/><rect x="5" y="20" width="4" height="2" fill="#233a7e"/><rect x="23" y="20" width="4" height="2" fill="#233a7e"/>
+              </svg>
+              <span class="photo-badge" data-i18n="photoTemp">фото тимчасове</span>
+            </div>
+            <div class="window-body">
+              <h3 class="card-title"><span data-i18n="ex5Title">Матричний принтер</span> <span class="year">1984</span></h3>
+              <p data-i18n="ex5Text">Друкував крапками, голосно й старанно. Його характерний звук пам'ятає кожен, хто працював в офісі 90-х.</p>
+            </div>
+          </article>
+
+          <article class="window exhibit">
+            <div class="window-bar"><span class="window-name">modem.bmp</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="exhibit-photo">
+              <svg viewBox="0 0 32 24" role="img" aria-label="Ілюстрація: модем" data-i18n-attr="aria-label:ex6Alt" shape-rendering="crispEdges">
+                <rect x="3" y="10" width="26" height="8" fill="#233a7e"/><rect x="5" y="9" width="22" height="1" fill="#1c4587"/>
+                <rect x="6" y="13" width="2" height="2" fill="#ffffff"/><rect x="10" y="13" width="2" height="2" fill="#ffffff"/><rect x="14" y="13" width="2" height="2" fill="#d3dbef"/><rect x="18" y="13" width="2" height="2" fill="#ffffff"/>
+                <rect x="5" y="18" width="3" height="2" fill="#233a7e"/><rect x="24" y="18" width="3" height="2" fill="#233a7e"/>
+                <rect x="25" y="4" width="1" height="6" fill="#1c4587"/><rect x="26" y="3" width="3" height="1" fill="#1c4587"/>
+              </svg>
+              <span class="photo-badge" data-i18n="photoTemp">фото тимчасове</span>
+            </div>
+            <div class="window-body">
+              <h3 class="card-title"><span data-i18n="ex6Title">Модем</span> <span class="year">1989</span></h3>
+              <p data-i18n="ex6Text">Пристрій, що з'єднував комп'ютер з інтернетом через телефонну лінію. Послухайте його знамените «пісню підключення».</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Кнопка «Показати більше»: увімкнути (прибрати hidden), коли колекція розшириться понад 6 карток -->
+        <div class="more-wrap" hidden>
+          <button class="btn btn-light" type="button" id="show-more" data-i18n="showMore">Показати більше</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. КУРСИ -->
+    <section class="section section-light" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <h2 class="section-title" id="courses-title"><span class="prompt" aria-hidden="true">&gt;</span> <span data-i18n="navCourses">Курси</span></h2>
+        <p class="section-lead" data-i18n="coursesLead">Невеликі групи, спокійний темп і практика на кожному занятті. Попередні знання не потрібні.</p>
+
+        <div class="card-grid">
+          <article class="window">
+            <div class="window-bar"><span class="window-name">course_01.exe</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="window-body">
+              <h3 class="card-title" data-i18n="course1Title">Комп'ютер без страху</h3>
+              <dl class="card-facts">
+                <div><dt data-i18n="lessons">Занять</dt><dd data-i18n="course1Les">8 занять по 90 хвилин</dd></div>
+                <div><dt data-i18n="forWhom">Для кого</dt><dd data-i18n="course1Who">Дорослі, які лише починають</dd></div>
+                <div><dt data-i18n="price">Ціна</dt><dd class="price" data-i18n="course1Price">1 600 грн за курс</dd></div>
+              </dl>
+              <a class="btn btn-dark" href="#signup" data-direction="course-1" data-i18n="ctaSignup">Записатися</a>
+            </div>
+          </article>
+
+          <article class="window">
+            <div class="window-bar"><span class="window-name">course_02.exe</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="window-body">
+              <h3 class="card-title" data-i18n="course2Title">Моя перша гра на Python</h3>
+              <dl class="card-facts">
+                <div><dt data-i18n="lessons">Занять</dt><dd data-i18n="course2Les">10 занять по 60 хвилин</dd></div>
+                <div><dt data-i18n="forWhom">Для кого</dt><dd data-i18n="course2Who">Школярі 10–15 років</dd></div>
+                <div><dt data-i18n="price">Ціна</dt><dd class="price" data-i18n="course2Price">2 400 грн за курс</dd></div>
+              </dl>
+              <a class="btn btn-dark" href="#signup" data-direction="course-2" data-i18n="ctaSignup">Записатися</a>
+            </div>
+          </article>
+
+          <article class="window">
+            <div class="window-bar"><span class="window-name">course_03.exe</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="window-body">
+              <h3 class="card-title" data-i18n="course3Title">Цифрова безпека для всієї родини</h3>
+              <dl class="card-facts">
+                <div><dt data-i18n="lessons">Занять</dt><dd data-i18n="course3Les">4 заняття по 90 хвилин</dd></div>
+                <div><dt data-i18n="forWhom">Для кого</dt><dd data-i18n="course3Who">Батьки разом із дітьми</dd></div>
+                <div><dt data-i18n="price">Ціна</dt><dd class="price" data-i18n="course3Price">900 грн за родину</dd></div>
+              </dl>
+              <a class="btn btn-dark" href="#signup" data-direction="course-3" data-i18n="ctaSignup">Записатися</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ФОРМА ЗАПИСУ + 7. КОНТАКТИ -->
+    <section class="section section-dark" id="signup" aria-labelledby="signup-title">
+      <div class="container signup-grid">
+        <div class="window form-window">
+          <div class="window-bar"><span class="window-name">signup.exe</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="window-body">
+            <h2 class="section-title section-title-small" id="signup-title" data-i18n="formTitle">Запис на екскурсію чи курс</h2>
+            <p class="form-intro" data-i18n="formIntro">Залиште свої дані — ми зателефонуємо, підтвердимо дату й відповімо на запитання.</p>
+
+            <form id="signup-form" novalidate>
+              <div class="field">
+                <label for="direction" data-i18n="fDirection">Напрям</label>
+                <select id="direction" name="direction" required aria-describedby="direction-error">
+                  <option value="" data-i18n="fChoose">Оберіть екскурсію або курс</option>
+                  <optgroup label="Екскурсії" data-i18n-attr="label:navTours">
+                    <option value="tour-1" data-i18n="tour1Title">Від лампи до мікрочипа</option>
+                    <option value="tour-2" data-i18n="tour2Title">Комп'ютери нашого дитинства</option>
+                    <option value="tour-3" data-i18n="tour3Title">Екскурсія для шкільної групи</option>
+                  </optgroup>
+                  <optgroup label="Курси" data-i18n-attr="label:navCourses">
+                    <option value="course-1" data-i18n="course1Title">Комп'ютер без страху</option>
+                    <option value="course-2" data-i18n="course2Title">Моя перша гра на Python</option>
+                    <option value="course-3" data-i18n="course3Title">Цифрова безпека для всієї родини</option>
+                  </optgroup>
+                </select>
+                <p class="field-error" id="direction-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="name" data-i18n="fName">Ім'я</label>
+                <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+                <p class="field-error" id="name-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="phone" data-i18n="fPhone">Телефон</label>
+                <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+380 XX XXX XX XX" required aria-describedby="phone-hint phone-error">
+                <p class="field-hint" id="phone-hint" data-i18n="fPhoneHint">Формат: +380 і 9 цифр, наприклад +380 67 123 45 67</p>
+                <p class="field-error" id="phone-error" aria-live="polite"></p>
+              </div>
+
+              <button class="btn btn-dark btn-submit" type="submit" data-i18n="fSubmit">Надіслати</button>
+            </form>
+
+            <div class="form-success" id="form-success" role="status" tabindex="-1" hidden>
+              <p class="terminal terminal-dark" aria-hidden="true">C:\MUSEUM&gt; send request.txt ... OK</p>
+              <p class="success-text" data-i18n="fSuccess">Дякуємо! Ми зателефонуємо Вам найближчим часом.</p>
+              <button class="btn btn-dark" type="button" id="form-again" data-i18n="fAgain">Надіслати ще одну заявку</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="window contacts-window" id="contacts">
+          <div class="window-bar"><span class="window-name">contacts.txt</span><span class="window-ctrl" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="window-body">
+            <h2 class="section-title section-title-small" data-i18n="navContacts">Контакти</h2>
+            <dl class="contact-list">
+              <div><dt data-i18n="cAddress">Адреса</dt><dd data-i18n="cAddressVal">м. Київ, вул. Музейна, 1 (тимчасова адреса)</dd></div>
+              <div><dt data-i18n="cHours">Години роботи</dt><dd data-i18n="cHoursVal">Вт–Нд: 10:00–18:00, понеділок — вихідний</dd></div>
+              <div><dt data-i18n="cPhone">Телефон</dt><dd><a href="tel:+380441234567">+380 44 123 45 67</a></dd></div>
+            </dl>
+            <div class="map-wrap">
+              <iframe title="Карта: розташування музею" data-i18n-attr="title:mapTitle"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=30.5050%2C50.4430%2C30.5410%2C50.4560&amp;layer=mapnik&amp;marker=50.4495%2C30.5230"
+                loading="lazy" referrerpolicy="no-referrer"></iframe>
+            </div>
+            <a class="btn btn-dark btn-route" href="https://www.openstreetmap.org/?mlat=50.4495&amp;mlon=30.5230#map=16/50.4495/30.5230" target="_blank" rel="noopener" data-i18n="cRoute">Прокласти маршрут</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. ПІДВАЛ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top" aria-label="Software and Computer Museum">
+        <svg class="logo-icon" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges">
+          <rect x="1" y="1" width="14" height="10" fill="currentColor"/>
+          <rect x="3" y="3" width="10" height="6" class="logo-screen"/>
+          <rect x="4" y="4" width="3" height="1" fill="currentColor"/>
+          <rect x="4" y="6" width="5" height="1" fill="currentColor"/>
+          <rect x="6" y="11" width="4" height="2" fill="currentColor"/>
+          <rect x="3" y="13" width="10" height="2" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">SCM<span class="logo-sub">Software &amp; Computer Museum</span></span>
+      </a>
+      <p class="footer-contacts">
+        <span data-i18n="cAddressVal">м. Київ, вул. Музейна, 1 (тимчасова адреса)</span><br>
+        <a href="tel:+380441234567">+380 44 123 45 67</a> · <span data-i18n="cHoursShort">Вт–Нд 10:00–18:00</span>
+      </p>
+      <div class="lang-switch" role="group" aria-label="Мова / Language">
+        <button type="button" data-lang="uk" aria-pressed="true">UA</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <p class="copyright">© 2026 Software and Computer Museum</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
